@@ -1,0 +1,1126 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #111827;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar h2 {
+  color: #2563eb;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navbar a:hover {
+  color: #2563eb;
+}
+
+
+/* =========================
+   HOME HERO
+========================= */
+
+.hero {
+  min-height: 500px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px 10%;
+  background: linear-gradient(135deg, #e0ecff, #ffffff);
+}
+
+.hero-text {
+  max-width: 550px;
+  color: #111827;
+}
+
+.hero-text h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  color: #111827;
+  font-weight: 800;
+}
+
+.hero-text p {
+  font-size: 19px;
+  color: #4b5563;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 15px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+
+/* =========================
+   HERO BOX
+========================= */
+
+.hero-box {
+  width: 330px;
+  height: 300px;
+  background: white;
+  color: #111827;
+  border-radius: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.hero-box div {
+  font-size: 70px;
+  margin-bottom: 15px;
+}
+
+.hero-box h2 {
+  color: #111827;
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.hero-box p {
+  color: #4b5563;
+  margin-top: 10px;
+}
+
+
+/* =========================
+   CAREER EXPLORER
+========================= */
+
+.career-explorer {
+  min-height: 100vh;
+  padding: 60px 10%;
+  text-align: center;
+  background: #f5f7fb;
+}
+
+.career-explorer > h1 {
+  color: #111827;
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.career-explorer > p {
+  color: #6b7280;
+  font-size: 18px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   QUIZ START BUTTON
+========================= */
+
+.quiz-start-button {
+  margin-bottom: 35px;
+  background: #2563eb;
+  font-weight: bold;
+}
+
+.quiz-start-button:hover {
+  background: #1d4ed8;
+}
+
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.search-box {
+  position: relative;
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 17px 55px 17px 20px;
+
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+
+  background: white;
+  color: #111827;
+
+  font-size: 16px;
+  outline: none;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.search-box input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 5px 20px rgba(37, 99, 235, 0.15);
+}
+
+.search-box input::placeholder {
+  color: #9ca3af;
+}
+
+
+/* =========================
+   CLEAR SEARCH
+========================= */
+
+.clear-search {
+  position: absolute;
+
+  right: 8px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  width: 38px;
+  height: 38px;
+
+  padding: 0;
+
+  border-radius: 50%;
+
+  background: #e5e7eb;
+  color: #374151;
+
+  font-size: 16px;
+}
+
+.clear-search:hover {
+  background: #d1d5db;
+}
+
+
+/* =========================
+   CAREER HEADING
+========================= */
+
+.career-explorer > h2 {
+  color: #111827;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+
+/* =========================
+   CAREER CARDS
+========================= */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+
+  padding: 30px 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #111827;
+  margin-bottom: 10px;
+  font-size: 21px;
+}
+
+.card p {
+  color: #6b7280;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+
+/* =========================
+   CARD SKILLS
+========================= */
+
+.card-skills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.card-skills span {
+  background: #eff6ff;
+  color: #2563eb;
+
+  padding: 5px 9px;
+
+  border-radius: 15px;
+
+  font-size: 12px;
+  font-weight: bold;
+}
+
+
+/* =========================
+   VIEW DETAILS BUTTON
+========================= */
+
+.card-button {
+  width: 100%;
+  padding: 11px 15px;
+  font-size: 14px;
+}
+
+.card-button:hover {
+  background: #1d4ed8;
+}
+
+
+/* =========================
+   NO SEARCH RESULTS
+========================= */
+
+.no-results {
+  background: white;
+
+  max-width: 500px;
+
+  margin: 30px auto;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.no-results div {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.no-results h3 {
+  color: #111827;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.no-results p {
+  color: #6b7280;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+  padding: 60px 10%;
+  text-align: center;
+  background: white;
+}
+
+.about h2 {
+  color: #111827;
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+.about p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background: #111827;
+  color: white;
+
+  text-align: center;
+
+  padding: 25px;
+}
+
+
+/* =========================
+   QUIZ PAGE
+========================= */
+
+.quiz {
+  min-height: 100vh;
+
+  background: #f5f7fb;
+
+  padding: 50px 10%;
+
+  text-align: center;
+}
+
+.quiz h1 {
+  font-size: 40px;
+  color: #2563eb;
+
+  margin-bottom: 10px;
+}
+
+.quiz > p {
+  color: #6b7280;
+
+  margin-bottom: 35px;
+
+  font-size: 17px;
+}
+
+
+/* =========================
+   QUIZ QUESTION
+========================= */
+
+.question {
+  background: white;
+
+  max-width: 700px;
+
+  margin: 20px auto;
+
+  padding: 30px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.question h3 {
+  color: #2563eb;
+
+  margin-bottom: 15px;
+
+  font-size: 18px;
+}
+
+.question h2 {
+  color: #111827;
+
+  font-size: 24px;
+
+  margin-bottom: 25px;
+
+  line-height: 1.4;
+}
+
+
+/* =========================
+   QUIZ OPTIONS
+========================= */
+
+.options {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.question button {
+  margin: 0;
+
+  width: 100%;
+
+  min-width: 100px;
+
+  background: #eff6ff;
+
+  color: #1e3a8a;
+
+  border: 2px solid #dbeafe;
+
+  padding: 14px 18px;
+
+  border-radius: 10px;
+
+  text-align: left;
+
+  font-size: 15px;
+}
+
+.question button:hover {
+  background: #2563eb;
+
+  color: white;
+
+  border-color: #2563eb;
+}
+
+.submit {
+  margin-top: 25px;
+
+  font-size: 18px;
+
+  padding: 15px 35px;
+}
+
+
+/* =========================
+   RESULT / DETAILS PAGE
+========================= */
+
+.result-page {
+  min-height: 100vh;
+
+  background: #f5f7fb;
+
+  padding: 50px 20px;
+
+  text-align: center;
+}
+
+.result-page > h1 {
+  font-size: 38px;
+
+  color: #2563eb;
+
+  margin-bottom: 35px;
+}
+
+
+/* =========================
+   RESULT CARD
+========================= */
+
+.result-card {
+  max-width: 750px;
+
+  margin: auto;
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.result-icon {
+  font-size: 70px;
+
+  margin-bottom: 10px;
+}
+
+.result-card h2 {
+  color: #111827;
+
+  font-size: 32px;
+
+  margin: 15px 0;
+}
+
+.result-description {
+  color: #4b5563;
+
+  font-size: 18px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================
+   RESULT SECTIONS
+========================= */
+
+.result-section {
+  margin-top: 30px;
+
+  padding: 20px;
+
+  background: #f8fafc;
+
+  border-radius: 12px;
+}
+
+.result-section h3 {
+  color: #111827;
+
+  margin-bottom: 15px;
+}
+
+.result-section p {
+  color: #4b5563;
+
+  line-height: 1.6;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills {
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+}
+
+.skills span {
+  background: #2563eb;
+
+  color: white;
+
+  padding: 8px 15px;
+
+  border-radius: 20px;
+
+  font-size: 14px;
+}
+
+
+/* =========================
+   HOME BUTTON
+========================= */
+
+.home-button {
+  margin-left: 10px;
+
+  background: #374151;
+}
+
+.home-button:hover {
+  background: #111827;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    padding: 60px 7%;
+  }
+
+  .hero-text h1 {
+    font-size: 45px;
+  }
+}
+
+
+@media (max-width: 800px) {
+
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .navbar a {
+    margin-left: 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+
+    text-align: center;
+
+    gap: 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .hero-box {
+    width: 300px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .navbar {
+    height: auto;
+
+    padding: 20px 5%;
+
+    flex-direction: column;
+
+    gap: 15px;
+  }
+
+  .navbar a {
+    margin-left: 8px;
+
+    font-size: 14px;
+  }
+
+  .hero {
+    padding: 50px 5%;
+  }
+
+  .hero-text h1 {
+    font-size: 34px;
+  }
+
+  .hero-text p {
+    font-size: 17px;
+  }
+
+  .hero-box {
+    width: 100%;
+    max-width: 330px;
+  }
+
+  .career-explorer {
+    padding: 40px 5%;
+  }
+
+  .career-explorer > h1 {
+    font-size: 34px;
+  }
+
+  .career-explorer > p {
+    font-size: 16px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz {
+    padding: 40px 5%;
+  }
+
+  .quiz h1 {
+    font-size: 32px;
+  }
+
+  .question {
+    padding: 22px 18px;
+  }
+
+  .question h2 {
+    font-size: 20px;
+  }
+
+  .result-card {
+    padding: 25px 18px;
+  }
+
+  .result-card h2 {
+    font-size: 27px;
+  }
+
+  .result-page > h1 {
+    font-size: 30px;
+  }
+
+  .home-button {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+}
+
+/* =========================
+   EXPLORER HEADER
+========================= */
+
+.explorer-header {
+  max-width: 750px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.explorer-icon {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.explorer-header h1 {
+  color: #111827;
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.explorer-header p {
+  color: #6b7280;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   QUIZ BANNER
+========================= */
+
+.quiz-banner {
+  max-width: 900px;
+  margin: 0 auto 50px;
+
+  padding: 25px 30px;
+
+  background: linear-gradient(
+    135deg,
+    #eff6ff,
+    #dbeafe
+  );
+
+  border: 1px solid #bfdbfe;
+
+  border-radius: 18px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 25px;
+
+  text-align: left;
+}
+
+.quiz-banner h2 {
+  color: #111827;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.quiz-banner p {
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+.quiz-banner button {
+  white-space: nowrap;
+  font-weight: bold;
+}
+
+
+/* =========================
+   HOW IT WORKS
+========================= */
+
+.how-it-works {
+  max-width: 1000px;
+  margin: 0 auto 55px;
+}
+
+.how-it-works > h2 {
+  color: #111827;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.step {
+  background: white;
+
+  padding: 25px 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+.step-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.step h3 {
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.step p {
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+
+/* =========================
+   POPULAR CAREERS
+========================= */
+
+.popular-title {
+  color: #111827;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.popular-subtitle {
+  color: #6b7280;
+  margin-bottom: 35px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+  .quiz-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .explorer-header h1 {
+    font-size: 34px;
+  }
+
+  .explorer-header p {
+    font-size: 16px;
+  }
+}
+/* =========================
+   MODERN HEADER
+========================= */
+
+.navbar {
+  height: 76px;
+  padding: 0 8%;
+  background: rgba(255, 255, 255, 0.95);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+
+  backdrop-filter: blur(10px);
+}
+
+
+/* Logo */
+
+.navbar h2 {
+  margin: 0;
+
+  font-size: 25px;
+  font-weight: 800;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  cursor: pointer;
+
+  letter-spacing: -0.5px;
+}
+
+
+/* Navigation */
+
+.navbar > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+/* Navigation Links */
+
+.navbar a {
+  position: relative;
+
+  text-decoration: none;
+
+  color: #374151;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  padding: 10px 16px;
+
+  margin-left: 0;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+
+/* Hover */
+
+.navbar a:hover {
+  color: #2563eb;
+
+  background: #eff6ff;
+
+  transform: translateY(-1px);
+}
+
+
+/* Underline animation */
+
+.navbar a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  bottom: 4px;
+
+  width: 0;
+  height: 2px;
+
+  background: #2563eb;
+
+  transform: translateX(-50%);
+
+  transition: width 0.25s ease;
+}
+
+.navbar a:hover::after {
+  width: 55%;
+}
+
+
+/* Career Finder logo hover */
+
+.navbar h2:hover {
+  transform: scale(1.03);
+
+  transition: 0.2s ease;
+}
+
+
+/* =========================
+   MOBILE HEADER
+========================= */
+
+@media (max-width: 600px) {
+
+  .navbar {
+    height: auto;
+
+    min-height: 70px;
+
+    padding: 12px 5%;
+
+    flex-direction: column;
+
+    gap: 8px;
+  }
+
+  .navbar h2 {
+    font-size: 22px;
+  }
+
+  .navbar > div {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .navbar a {
+    font-size: 14px;
+
+    padding: 8px 11px;
+  }
+
+}
